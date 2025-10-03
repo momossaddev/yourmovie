@@ -1,0 +1,14 @@
+RewriteEngine On
+RewriteBase /
+
+# تحويل URL لمسلسلات: /مسلسل/any-text-ID => series_details.php?id=ID
+RewriteRule ^مسلسل/(.+)-([0-9]+)/?$ series_details.php?id=$2 [L,QSA]
+
+# تحويل URL للأفلام: /فيلم/any-text-ID => movie_details.php?id=ID
+RewriteRule ^فيلم/(.+)-([0-9]+)/?$ movie_details.php?id=$2 [L,QSA]
+
+# تحويل URL للبرامج: /برنامج/any-text-ID => program_details.php?id=ID
+RewriteRule ^برنامج/(.+)-([0-9]+)/?$ program_details.php?id=$2 [L,QSA]
+
+# تحويل URL لقنوات IPTV: /iptv/any-text-ID => iptv_details.php?id=ID
+RewriteRule ^iptv/(.+)-([0-9]+)/?$ iptv_details.php?id=$2 [L,QSA]
